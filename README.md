@@ -1,1 +1,3 @@
 -used gits python library for gitignore.
+- uv sync --all-groups to fuplicate all requirements.
+- backend and frontend kept in separate repos.
